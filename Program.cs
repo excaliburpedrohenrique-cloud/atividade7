@@ -1,32 +1,92 @@
-﻿    //Código sem utilização de métodos
-    
-    Console.WriteLine("Digite o primeiro número:");
-    double numero1 = double.Parse(Console.ReadLine());
+﻿ 
+double numero1 = LerNumero("Digite o primeiro número:");
+double numero2 = LerNumero("Digite o segundo número:");
 
-    Console.WriteLine("Digite o segundo número:");
-    double numero2 = double.Parse(Console.ReadLine());
+ExibirMenu();
 
+int opcao = int.Parse(Console.ReadLine());
+
+double resultado = Calcular(opcao, numero1, numero2);
+
+Console.WriteLine($"Resultado: {resultado}");
+
+//Métodos
+static double LerNumero(string mensagem)
+{
+    Console.WriteLine(mensagem);
+    return double.Parse(Console.ReadLine());
+}
+
+static void ExibirMenu()
+{
     Console.WriteLine("Escolha a operação:");
     Console.WriteLine("1 - Soma");
     Console.WriteLine("2 - Subtração");
     Console.WriteLine("3 - Multiplicação");
     Console.WriteLine("4 - Divisão");
+    Console.WriteLine("5 - Média");
+    Console.WriteLine("6 - Dobro");
+    Console.WriteLine("7 - Resto da divisão");
+}
 
-    int opcao = int.Parse(Console.ReadLine());
+static double Calcular(int opcao, double numero1, double numero2)
+{
+    switch (opcao)
+    {
+        case 1:
+            return Somar(numero1, numero2);
+        case 2:
+            return Subtrair(numero1, numero2);
+        case 3:
+            return Multiplicar(numero1, numero2);
+        case 4:
+            return Dividir(numero1, numero2);
+        case 5:
+            return Media(numero1, numero2);
+        case 6:
+            return Dobro(numero1, numero2);
+        case 7:
+            return RestoDivisao(numero1, numero2);
+        default:
+            Console.WriteLine("Opção inválida!");
+            return 0;
+    }
 
-    if (opcao == 1)
-    {
-        Console.WriteLine($"Resultado: {numero1 + numero2}");
-    }
-    else if (opcao == 2)
-    {
-        Console.WriteLine($"Resultado: {numero1 - numero2}");
-    }
-    else if (opcao == 3)
-    {
-        Console.WriteLine($"Resultado: {numero1 * numero2}");
-    }
-    else if (opcao == 4)
-    {
-        Console.WriteLine($"Resultado: {numero1 / numero2}");
-    }
+}
+
+static double Somar(double numero1, double numero2)
+{
+    return numero1 + numero2;
+}
+
+static double Subtrair(double numero1, double numero2)
+{
+    return numero1 - numero2;
+}
+
+static double Multiplicar(double numero1, double numero2)
+{
+    return numero1 * numero2;
+}
+
+static double Dividir(double numero1, double numero2)
+{
+    return numero1 / numero2;
+}
+
+static double Media(double numero1, double numero2)
+{
+    return (numero1 + numero2) / 2; 
+}
+
+static double Dobro(double numero1, double numero2)
+{
+    return numero1 * 2;
+    return numero2 * 2;
+}
+
+static double RestoDivisao(double numero1, double numero2)
+{
+    return numero1 % numero2;
+}
+

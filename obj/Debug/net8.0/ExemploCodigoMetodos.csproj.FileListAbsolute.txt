@@ -1,0 +1,15 @@
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\bin\Debug\net8.0\ExemploCodigoMetodos.exe
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\bin\Debug\net8.0\ExemploCodigoMetodos.deps.json
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\bin\Debug\net8.0\ExemploCodigoMetodos.runtimeconfig.json
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\bin\Debug\net8.0\ExemploCodigoMetodos.dll
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\bin\Debug\net8.0\ExemploCodigoMetodos.pdb
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.AssemblyInfoInputs.cache
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.AssemblyInfo.cs
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.csproj.CoreCompileInputs.cache
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.sourcelink.json
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.dll
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\refint\ExemploCodigoMetodos.dll
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.pdb
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ExemploCodigoMetodos.genruntimeconfig.cache
+C:\Users\18054082401\Desktop\Nova pasta\atividade7\aula-metodos-csharp\obj\Debug\net8.0\ref\ExemploCodigoMetodos.dll
