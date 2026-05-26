@@ -44,7 +44,7 @@ static double Calcular(int opcao, double numero1, double numero2)
         case 5:
             return Media(numero1, numero2);
         case 6:
-            return Dobro(numero1, numero2);
+            return Dobro(numero1);
         case 7:
             return RestoDivisao(numero1, numero2);
         default:
@@ -79,10 +79,10 @@ static double Media(double numero1, double numero2)
     return (numero1 + numero2) / 2; 
 }
 
-static double Dobro(double numero1, double numero2)
+static double Dobro(double numero1)
 {
     return numero1 * 2;
-    return numero2 * 2;
+    
 }
 
 static double RestoDivisao(double numero1, double numero2)
